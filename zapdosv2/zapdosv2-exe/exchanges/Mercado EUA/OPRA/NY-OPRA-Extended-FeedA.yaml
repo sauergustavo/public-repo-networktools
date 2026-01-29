@@ -1,0 +1,42 @@
+exchange: NY-OPRA-Extended-FeedA
+channels:
+  "OPRA 91":
+    Broadcast:
+      multicast_ip: 224.0.86.0
+      port: 11301
+    Retransmission:
+      multicast_ip: 224.0.86.8
+      port: 13301
+    TestBroadcast:
+      multicast_ip: 224.0.86.136
+      port: 14301
+  "OPRA 92":
+    Broadcast:
+      multicast_ip: 224.0.86.1
+      port: 11302
+    Retransmission:
+      multicast_ip: 224.0.86.9
+      port: 13302
+    TestBroadcast:
+      multicast_ip: 224.0.86.137
+      port: 14302
+  "OPRA 93":
+    Broadcast:
+      multicast_ip: 224.0.86.2
+      port: 11303
+    Retransmission:
+      multicast_ip: 224.0.86.10
+      port: 13303
+    TestBroadcast:
+      multicast_ip: 224.0.86.138
+      port: 14303
+  "OPRA 94":
+    Broadcast:
+      multicast_ip: 224.0.86.3
+      port: 11304
+    Retransmission:
+      multicast_ip: 224.0.86.11
+      port: 13304
+    TestBroadcast:
+      multicast_ip: 224.0.86.139
+      port: 14304

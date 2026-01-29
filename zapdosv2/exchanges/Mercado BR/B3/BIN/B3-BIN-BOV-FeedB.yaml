@@ -1,0 +1,38 @@
+exchange: B3-BIN-BOV-FeedB
+channels:
+  "Canal 80":
+    Incremental:
+      multicast_ip: 233.252.9.107
+      port: 20080
+  "Canal 82":
+    Incremental:
+      multicast_ip: 233.252.9.110
+      port: 20082
+  "Canal 84":
+    Incremental:
+      multicast_ip: 233.252.9.113
+      port: 20084
+  "Canal 86":
+    Incremental:
+      multicast_ip: 233.252.9.116
+      port: 20086
+  "Canal 88":
+    Incremental:
+      multicast_ip: 233.252.9.119
+      port: 20088
+  "Canal 90":
+    Incremental:
+      multicast_ip: 233.252.9.122
+      port: 20090
+  "Canal 92":
+    Incremental:
+      multicast_ip: 233.252.9.125
+      port: 20092
+  "Canal 94":
+    Incremental:
+      multicast_ip: 233.252.9.128
+      port: 20094
+  "Canal 98":
+    Incremental:
+      multicast_ip: 233.252.9.131
+      port: 20098

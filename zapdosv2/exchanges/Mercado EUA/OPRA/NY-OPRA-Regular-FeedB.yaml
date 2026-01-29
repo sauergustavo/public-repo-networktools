@@ -1,0 +1,194 @@
+exchange: NY-OPRA-Regular-FeedB
+channels:
+  "OPRA 1":
+    Broadcast:
+      multicast_ip: 233.43.202.33
+      port: 12101
+  "OPRA 2":
+    Broadcast:
+      multicast_ip: 233.43.202.34
+      port: 12102
+  "OPRA 3":
+    Broadcast:
+      multicast_ip: 233.43.202.35
+      port: 12103
+  "OPRA 4":
+    Broadcast:
+      multicast_ip: 233.43.202.36
+      port: 12104
+  "OPRA 5":
+    Broadcast:
+      multicast_ip: 233.43.202.37
+      port: 12105
+  "OPRA 6":
+    Broadcast:
+      multicast_ip: 233.43.202.38
+      port: 12106
+  "OPRA 7":
+    Broadcast:
+      multicast_ip: 233.43.202.39
+      port: 12107
+  "OPRA 8":
+    Broadcast:
+      multicast_ip: 233.43.202.40
+      port: 12108
+  "OPRA 9":
+    Broadcast:
+      multicast_ip: 233.43.202.41
+      port: 12109
+  "OPRA 10":
+    Broadcast:
+      multicast_ip: 233.43.202.42
+      port: 12110
+  "OPRA 11":
+    Broadcast:
+      multicast_ip: 233.43.202.43
+      port: 12111
+  "OPRA 12":
+    Broadcast:
+      multicast_ip: 233.43.202.44
+      port: 12112
+  "OPRA 13":
+    Broadcast:
+      multicast_ip: 233.43.202.45
+      port: 12113
+  "OPRA 14":
+    Broadcast:
+      multicast_ip: 233.43.202.46
+      port: 12114
+  "OPRA 15":
+    Broadcast:
+      multicast_ip: 233.43.202.47
+      port: 12115
+  "OPRA 16":
+    Broadcast:
+      multicast_ip: 233.43.202.48
+      port: 12116
+  "OPRA 17":
+    Broadcast:
+      multicast_ip: 233.43.202.49
+      port: 12117
+  "OPRA 18":
+    Broadcast:
+      multicast_ip: 233.43.202.50
+      port: 12118
+  "OPRA 19":
+    Broadcast:
+      multicast_ip: 233.43.202.51
+      port: 12119
+  "OPRA 20":
+    Broadcast:
+      multicast_ip: 233.43.202.52
+      port: 12120
+  "OPRA 21":
+    Broadcast:
+      multicast_ip: 233.43.202.53
+      port: 12121
+  "OPRA 22":
+    Broadcast:
+      multicast_ip: 233.43.202.54
+      port: 12122
+  "OPRA 23":
+    Broadcast:
+      multicast_ip: 233.43.202.55
+      port: 12123
+  "OPRA 24":
+    Broadcast:
+      multicast_ip: 233.43.202.56
+      port: 12124
+  "OPRA 25":
+    Broadcast:
+      multicast_ip: 233.43.202.161
+      port: 17101
+  "OPRA 26":
+    Broadcast:
+      multicast_ip: 233.43.202.162
+      port: 17102
+  "OPRA 27":
+    Broadcast:
+      multicast_ip: 233.43.202.163
+      port: 17103
+  "OPRA 28":
+    Broadcast:
+      multicast_ip: 233.43.202.164
+      port: 17104
+  "OPRA 29":
+    Broadcast:
+      multicast_ip: 233.43.202.165
+      port: 17105
+  "OPRA 30":
+    Broadcast:
+      multicast_ip: 233.43.202.166
+      port: 17106
+  "OPRA 31":
+    Broadcast:
+      multicast_ip: 233.43.202.167
+      port: 17107
+  "OPRA 32":
+    Broadcast:
+      multicast_ip: 233.43.202.168
+      port: 17108
+  "OPRA 33":
+    Broadcast:
+      multicast_ip: 233.43.202.169
+      port: 17109
+  "OPRA 34":
+    Broadcast:
+      multicast_ip: 233.43.202.170
+      port: 17110
+  "OPRA 35":
+    Broadcast:
+      multicast_ip: 233.43.202.171
+      port: 17111
+  "OPRA 36":
+    Broadcast:
+      multicast_ip: 233.43.202.172
+      port: 17112
+  "OPRA 37":
+    Broadcast:
+      multicast_ip: 233.43.202.173
+      port: 17113
+  "OPRA 38":
+    Broadcast:
+      multicast_ip: 233.43.202.174
+      port: 17114
+  "OPRA 39":
+    Broadcast:
+      multicast_ip: 233.43.202.175
+      port: 17115
+  "OPRA 40":
+    Broadcast:
+      multicast_ip: 233.43.202.176
+      port: 17116
+  "OPRA 41":
+    Broadcast:
+      multicast_ip: 233.43.202.177
+      port: 17117
+  "OPRA 42":
+    Broadcast:
+      multicast_ip: 233.43.202.178
+      port: 17118
+  "OPRA 43":
+    Broadcast:
+      multicast_ip: 233.43.202.179
+      port: 17119
+  "OPRA 44":
+    Broadcast:
+      multicast_ip: 233.43.202.180
+      port: 17120
+  "OPRA 45":
+    Broadcast:
+      multicast_ip: 233.43.202.181
+      port: 17121
+  "OPRA 46":
+    Broadcast:
+      multicast_ip: 233.43.202.182
+      port: 17122
+  "OPRA 47":
+    Broadcast:
+      multicast_ip: 233.43.202.183
+      port: 17123
+  "OPRA 48":
+    Broadcast:
+      multicast_ip: 233.43.202.184
+      port: 17124

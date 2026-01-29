@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zapdos", "Zapdos.csproj", "{C875DBC8-E823-4F47-8E94-2DA82548EFC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zapdos.Core", "Zapdos.Core\Zapdos.Core.csproj", "{AA4E0E04-2CD9-47CB-A73E-3BEA970027DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zapdos.Tests", "Zapdos.Tests\Zapdos.Tests.csproj", "{1E201D31-450C-46C9-A589-364B80DF7BD2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C875DBC8-E823-4F47-8E94-2DA82548EFC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C875DBC8-E823-4F47-8E94-2DA82548EFC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C875DBC8-E823-4F47-8E94-2DA82548EFC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C875DBC8-E823-4F47-8E94-2DA82548EFC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA4E0E04-2CD9-47CB-A73E-3BEA970027DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA4E0E04-2CD9-47CB-A73E-3BEA970027DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA4E0E04-2CD9-47CB-A73E-3BEA970027DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA4E0E04-2CD9-47CB-A73E-3BEA970027DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E201D31-450C-46C9-A589-364B80DF7BD2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E201D31-450C-46C9-A589-364B80DF7BD2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E201D31-450C-46C9-A589-364B80DF7BD2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E201D31-450C-46C9-A589-364B80DF7BD2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,92 @@
+exchange: B3-BIN-BOV-FeedC
+channels:
+  "Canal 80":
+    Incremental:
+      multicast_ip: 233.252.15.107
+      port: 20080
+    Instrument:
+      multicast_ip: 233.252.15.108
+      port: 10080
+    MarketRecovery:
+      multicast_ip: 233.252.15.106
+      port: 30080
+  "Canal 82":
+    Incremental:
+      multicast_ip: 233.252.15.110
+      port: 20082
+    Instrument:
+      multicast_ip: 233.252.15.111
+      port: 10082
+    MarketRecovery:
+      multicast_ip: 233.252.15.109
+      port: 30082
+  "Canal 84":
+    Incremental:
+      multicast_ip: 233.252.15.113
+      port: 20084
+    Instrument:
+      multicast_ip: 233.252.15.114
+      port: 10084
+    MarketRecovery:
+      multicast_ip: 233.252.15.112
+      port: 30084
+  "Canal 86":
+    Incremental:
+      multicast_ip: 233.252.15.116
+      port: 20086
+    Instrument:
+      multicast_ip: 233.252.15.117
+      port: 10086
+    MarketRecovery:
+      multicast_ip: 233.252.15.115
+      port: 30086
+  "Canal 88":
+    Incremental:
+      multicast_ip: 233.252.15.119
+      port: 20088
+    Instrument:
+      multicast_ip: 233.252.15.120
+      port: 10088
+    MarketRecovery:
+      multicast_ip: 233.252.15.118
+      port: 30088
+  "Canal 90":
+    Incremental:
+      multicast_ip: 233.252.15.122
+      port: 20090
+    Instrument:
+      multicast_ip: 233.252.15.123
+      port: 10090
+    MarketRecovery:
+      multicast_ip: 233.252.15.121
+      port: 30090
+  "Canal 92":
+    Incremental:
+      multicast_ip: 233.252.15.125
+      port: 20092
+    Instrument:
+      multicast_ip: 233.252.15.126
+      port: 10092
+    MarketRecovery:
+      multicast_ip: 233.252.15.124
+      port: 30092
+  "Canal 94":
+    Incremental:
+      multicast_ip: 233.252.15.128
+      port: 20094
+    Instrument:
+      multicast_ip: 233.252.15.129
+      port: 10094
+    MarketRecovery:
+      multicast_ip: 233.252.15.127
+      port: 30094
+  "Canal 98":
+    Incremental:
+      multicast_ip: 233.252.15.131
+      port: 20098
+    Instrument:
+      multicast_ip: 233.252.15.132
+      port: 10098
+    MarketRecovery:
+      multicast_ip: 233.252.15.130
+      port: 30098

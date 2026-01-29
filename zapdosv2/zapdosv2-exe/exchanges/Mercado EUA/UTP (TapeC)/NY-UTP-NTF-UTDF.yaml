@@ -1,0 +1,26 @@
+exchange: NY-UTP-NTF-UTDF
+channels:
+  "Channel 1":
+    Broadcast:
+      multicast_ip: 233.56.159.21
+      port: 55640
+  "Channel 2":
+    Broadcast:
+      multicast_ip: 233.56.159.21
+      port: 55641
+  "Channel 3":
+    Broadcast:
+      multicast_ip: 233.56.159.21
+      port: 55642
+  "Channel 4":
+    Broadcast:
+      multicast_ip: 233.56.159.21
+      port: 55643
+  "Channel 5":
+    Broadcast:
+      multicast_ip: 233.56.159.21
+      port: 55644
+  "Channel 6":
+    Broadcast:
+      multicast_ip: 233.56.159.21
+      port: 55645

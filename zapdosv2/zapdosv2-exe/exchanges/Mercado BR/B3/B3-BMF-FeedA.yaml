@@ -1,0 +1,102 @@
+exchange: B3-BMF-FeedA
+channels:
+  "Canal 1":
+    Incremental:
+      multicast_ip: 233.252.14.2
+      port: 30001
+    Instrument:
+      multicast_ip: 233.252.14.1
+      port: 10001
+    MarketRecovery:
+      multicast_ip: 233.252.14.3
+      port: 20001
+  "Canal 2":
+    Incremental:
+      multicast_ip: 233.252.14.9
+      port: 30002
+    Instrument:
+      multicast_ip: 233.252.14.8
+      port: 10002
+    MarketRecovery:
+      multicast_ip: 233.252.14.10
+      port: 20002
+  "Canal 3":
+    Incremental:
+      multicast_ip: 233.252.14.16
+      port: 30003
+    Instrument:
+      multicast_ip: 233.252.14.15
+      port: 10003
+    MarketRecovery:
+      multicast_ip: 233.252.14.17
+      port: 20003
+  "Canal 4":
+    Incremental:
+      multicast_ip: 233.252.14.23
+      port: 30004
+    Instrument:
+      multicast_ip: 233.252.14.22
+      port: 10004
+    MarketRecovery:
+      multicast_ip: 233.252.14.24
+      port: 20004
+  "Canal 5":
+    Incremental:
+      multicast_ip: 233.252.14.30
+      port: 30005
+    Instrument:
+      multicast_ip: 233.252.14.29
+      port: 10005
+    MarketRecovery:
+      multicast_ip: 233.252.14.31
+      port: 20005
+  "Canal 6":
+    Incremental:
+      multicast_ip: 233.252.14.37
+      port: 30006
+    Instrument:
+      multicast_ip: 233.252.14.36
+      port: 10006
+    MarketRecovery:
+      multicast_ip: 233.252.14.38
+      port: 20006
+  "Canal 7":
+    Incremental:
+      multicast_ip: 233.252.14.44
+      port: 30007
+    Instrument:
+      multicast_ip: 233.252.14.43
+      port: 10007
+    MarketRecovery:
+      multicast_ip: 233.252.14.45
+      port: 20007
+  "Canal 8":
+    Incremental:
+      multicast_ip: 233.252.14.51
+      port: 30008
+    Instrument:
+      multicast_ip: 233.252.14.50
+      port: 10008
+    MarketRecovery:
+      multicast_ip: 233.252.14.52
+      port: 20008
+  "Canal 9":
+    Incremental:
+      multicast_ip: 233.252.14.58
+      port: 30009
+    Instrument:
+      multicast_ip: 233.252.14.57
+      port: 10009
+    MarketRecovery:
+      multicast_ip: 233.252.14.59
+      port: 20009
+  "Canal 10":
+    Incremental:
+      multicast_ip: 233.252.14.65
+      port: 30010
+    Instrument:
+      multicast_ip: 233.252.14.64
+      port: 10010
+    MarketRecovery:
+      multicast_ip: 233.252.14.66
+      port: 20010

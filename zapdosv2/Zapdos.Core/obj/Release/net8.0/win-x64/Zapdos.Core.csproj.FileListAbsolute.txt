@@ -1,0 +1,12 @@
+Y:\zapdosv2\Zapdos.Core\bin\Release\net8.0\win-x64\Zapdos.Core.deps.json
+Y:\zapdosv2\Zapdos.Core\bin\Release\net8.0\win-x64\Zapdos.Core.dll
+Y:\zapdosv2\Zapdos.Core\bin\Release\net8.0\win-x64\Zapdos.Core.pdb
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\Zapdos.Core.GeneratedMSBuildEditorConfig.editorconfig
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\Zapdos.Core.AssemblyInfoInputs.cache
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\Zapdos.Core.AssemblyInfo.cs
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\Zapdos.Core.csproj.CoreCompileInputs.cache
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\Zapdos.Core.sourcelink.json
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\Zapdos.Core.dll
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\refint\Zapdos.Core.dll
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\Zapdos.Core.pdb
+Y:\zapdosv2\Zapdos.Core\obj\Release\net8.0\win-x64\ref\Zapdos.Core.dll

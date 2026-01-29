@@ -1,0 +1,166 @@
+exchange: B3-BOV-FeedB
+channels:
+  "Canal 52":
+    Incremental:
+      multicast_ip: 233.252.15.114
+      port: 30052
+    Instrument:
+      multicast_ip: 233.252.15.113
+      port: 10052
+    MarketRecovery:
+      multicast_ip: 233.252.15.115
+      port: 20052
+  "Canal 53":
+    Incremental:
+      multicast_ip: 233.252.15.121
+      port: 30053
+    Instrument:
+      multicast_ip: 233.252.15.120
+      port: 10053
+    MarketRecovery:
+      multicast_ip: 233.252.15.122
+      port: 20053
+  "Canal 54":
+    Incremental:
+      multicast_ip: 233.252.15.128
+      port: 30054
+    Instrument:
+      multicast_ip: 233.252.15.127
+      port: 10054
+    MarketRecovery:
+      multicast_ip: 233.252.15.129
+      port: 20054
+  "Canal 55":
+    Incremental:
+      multicast_ip: 233.252.15.135
+      port: 30055
+    Instrument:
+      multicast_ip: 233.252.15.134
+      port: 10055
+    MarketRecovery:
+      multicast_ip: 233.252.15.136
+      port: 20055
+  "Canal 56":
+    Incremental:
+      multicast_ip: 233.252.15.142
+      port: 30056
+    Instrument:
+      multicast_ip: 233.252.15.141
+      port: 10056
+    MarketRecovery:
+      multicast_ip: 233.252.15.143
+      port: 20056
+  "Canal 57":
+    Incremental:
+      multicast_ip: 233.252.15.149
+      port: 30057
+    Instrument:
+      multicast_ip: 233.252.15.148
+      port: 10057
+    MarketRecovery:
+      multicast_ip: 233.252.15.150
+      port: 20057
+  "Canal 58":
+    Incremental:
+      multicast_ip: 233.252.15.156
+      port: 30058
+    Instrument:
+      multicast_ip: 233.252.15.155
+      port: 10058
+    MarketRecovery:
+      multicast_ip: 233.252.15.157
+      port: 20058
+  "Canal 59":
+    Incremental:
+      multicast_ip: 233.252.15.163
+      port: 30059
+    Instrument:
+      multicast_ip: 233.252.15.162
+      port: 10059
+    MarketRecovery:
+      multicast_ip: 233.252.15.164
+      port: 20059
+  "Canal 60":
+    Incremental:
+      multicast_ip: 233.252.15.170
+      port: 30060
+    Instrument:
+      multicast_ip: 233.252.15.169
+      port: 10060
+    MarketRecovery:
+      multicast_ip: 233.252.15.171
+      port: 20060
+  "Canal 61":
+    Incremental:
+      multicast_ip: 233.252.15.177
+      port: 30061
+    Instrument:
+      multicast_ip: 233.252.15.176
+      port: 10061
+    MarketRecovery:
+      multicast_ip: 233.252.15.178
+      port: 20061
+  "Canal 62":
+    Incremental:
+      multicast_ip: 233.252.15.180
+      port: 30062
+    Instrument:
+      multicast_ip: 233.252.15.179
+      port: 10062
+    MarketRecovery:
+      multicast_ip: 233.252.15.181
+      port: 20062
+  "Canal 63":
+    Incremental:
+      multicast_ip: 233.252.15.182
+      port: 20063
+  "Canal 64":
+    Incremental:
+      multicast_ip: 233.252.15.184
+      port: 30064
+    Instrument:
+      multicast_ip: 233.252.15.183
+      port: 10064
+    MarketRecovery:
+      multicast_ip: 233.252.15.185
+      port: 20064
+  "Canal 65":
+    Incremental:
+      multicast_ip: 233.252.15.187
+      port: 30065
+    Instrument:
+      multicast_ip: 233.252.15.186
+      port: 10065
+    MarketRecovery:
+      multicast_ip: 233.252.15.188
+      port: 20065
+  "Canal 66":
+    Incremental:
+      multicast_ip: 233.252.15.194
+      port: 30066
+    Instrument:
+      multicast_ip: 233.252.15.193
+      port: 10066
+    MarketRecovery:
+      multicast_ip: 233.252.15.195
+      port: 20066
+  "Canal 67":
+    Incremental:
+      multicast_ip: 233.252.15.201
+      port: 30067
+    Instrument:
+      multicast_ip: 233.252.15.200
+      port: 10067
+    MarketRecovery:
+      multicast_ip: 233.252.15.202
+      port: 20067
+  "Canal 68":
+    Incremental:
+      multicast_ip: 233.252.15.208
+      port: 30068
+    Instrument:
+      multicast_ip: 233.252.15.207
+      port: 10068
+    MarketRecovery:
+      multicast_ip: 233.252.15.209
+      port: 20068

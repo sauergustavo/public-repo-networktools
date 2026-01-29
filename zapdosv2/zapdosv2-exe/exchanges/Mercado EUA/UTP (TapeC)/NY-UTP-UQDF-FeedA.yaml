@@ -1,0 +1,44 @@
+exchange: NY-UTP-UQDF-FeedA
+channels:
+  "Channel 1":
+    Broadcast:
+      multicast_ip: 233.46.176.0
+      port: 55630
+    TestBroadcast:
+      multicast_ip: 233.46.176.48
+      port: 55550
+  "Channel 2":
+    Broadcast:
+      multicast_ip: 233.46.176.1
+      port: 55631
+    TestBroadcast:
+      multicast_ip: 233.46.176.49
+      port: 55651
+  "Channel 3":
+    Broadcast:
+      multicast_ip: 233.46.176.2
+      port: 55632
+    TestBroadcast:
+      multicast_ip: 233.46.176.50
+      port: 55652
+  "Channel 4":
+    Broadcast:
+      multicast_ip: 233.46.176.3
+      port: 55633
+    TestBroadcast:
+      multicast_ip: 233.46.176.51
+      port: 55653
+  "Channel 5":
+    Broadcast:
+      multicast_ip: 233.46.176.4
+      port: 55634
+    TestBroadcast:
+      multicast_ip: 233.46.176.52
+      port: 55654
+  "Channel 6":
+    Broadcast:
+      multicast_ip: 233.46.176.5
+      port: 55635
+    TestBroadcast:
+      multicast_ip: 233.46.176.53
+      port: 55655

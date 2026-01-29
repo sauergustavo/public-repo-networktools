@@ -1,0 +1,62 @@
+exchange: B3-BIN-BMF-FeedC
+channels:
+  "Canal 68":
+    Incremental:
+      multicast_ip: 233.252.15.5
+      port: 20068
+    Instrument:
+      multicast_ip: 233.252.15.6
+      port: 10068
+    MarketRecovery:
+      multicast_ip: 233.252.15.4
+      port: 30068
+  "Canal 70":
+    Incremental:
+      multicast_ip: 233.252.15.8
+      port: 20070
+    Instrument:
+      multicast_ip: 233.252.15.9
+      port: 10070
+    MarketRecovery:
+      multicast_ip: 233.252.15.7
+      port: 30070
+  "Canal 72":
+    Incremental:
+      multicast_ip: 233.252.15.11
+      port: 20072
+    Instrument:
+      multicast_ip: 233.252.15.12
+      port: 10072
+    MarketRecovery:
+      multicast_ip: 233.252.15.10
+      port: 30072
+  "Canal 74":
+    Incremental:
+      multicast_ip: 233.252.15.14
+      port: 20074
+    Instrument:
+      multicast_ip: 233.252.15.15
+      port: 10074
+    MarketRecovery:
+      multicast_ip: 233.252.15.13
+      port: 30074
+  "Canal 76":
+    Incremental:
+      multicast_ip: 233.252.15.17
+      port: 20076
+    Instrument:
+      multicast_ip: 233.252.15.18
+      port: 10076
+    MarketRecovery:
+      multicast_ip: 233.252.15.16
+      port: 30076
+  "Canal 78":
+    Incremental:
+      multicast_ip: 233.252.15.20
+      port: 20078
+    Instrument:
+      multicast_ip: 233.252.15.21
+      port: 10078
+    MarketRecovery:
+      multicast_ip: 233.252.15.19
+      port: 30078

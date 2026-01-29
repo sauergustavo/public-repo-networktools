@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\zapdos.ico</ApplicationIcon>
+    <AssemblyName>Zapdos</AssemblyName>
+    <RootNamespace>Zapdos</RootNamespace>
+    
+
+
+    <!-- Optimizations for smaller exe -->
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <PublishTrimmed>false</PublishTrimmed>
+    <TrimMode>false</TrimMode>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    
+    <!-- Size Reductions (Safe) -->
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>none</DebugType>
+
+    <!-- Suppress trim warnings for WPF -->
+    <EnableTrimAnalyzer>false</EnableTrimAnalyzer>
+  </PropertyGroup>
+
+  <!-- Framework-dependent build profile -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release-FD'">
+    <SelfContained>false</SelfContained>
+    <PublishTrimmed>false</PublishTrimmed>
+    <PublishSingleFile>true</PublishSingleFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Zapdos.Core\**" />
+    <Compile Remove="Zapdos.Tests\**" />
+    <EmbeddedResource Remove="Zapdos.Core\**" />
+    <EmbeddedResource Remove="Zapdos.Tests\**" />
+    <None Remove="Zapdos.Core\**" />
+    <None Remove="Zapdos.Tests\**" />
+    <None Update="exchanges\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </None>
+    <Resource Include="Assets\zapdos.ico" />
+      <ApplicationDefinition Include="src\App.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="Zapdos.Core\Zapdos.Core.csproj" />
+  </ItemGroup>
+
+</Project>

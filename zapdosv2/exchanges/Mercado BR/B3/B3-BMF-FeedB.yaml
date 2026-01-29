@@ -1,0 +1,75 @@
+exchange: B3-BMF-FeedB
+channels:
+  "Canal 1":
+    Incremental:
+      multicast_ip: 233.252.16.2
+      port: 30001
+    Instrument:
+      multicast_ip: 233.252.16.1
+      port: 10001
+    MarketRecovery:
+      multicast_ip: 233.252.16.3
+      port: 20001
+  "Canal 2":
+    Incremental:
+      multicast_ip: 233.252.16.9
+      port: 30002
+    Instrument:
+      multicast_ip: 233.252.16.8
+      port: 10002
+    MarketRecovery:
+      multicast_ip: 233.252.16.10
+      port: 20002
+  "Canal 3":
+    Incremental:
+      multicast_ip: 233.252.16.16
+      port: 30003
+    Instrument:
+      multicast_ip: 233.252.16.15
+      port: 10003
+    MarketRecovery:
+      multicast_ip: 233.252.16.17
+      port: 20003
+  "Canal 4":
+    Incremental:
+      multicast_ip: 233.252.16.23
+      port: 30004
+    Instrument:
+      multicast_ip: 233.252.16.22
+      port: 10004
+    MarketRecovery:
+      multicast_ip: 233.252.16.24
+      port: 20004
+  "Canal 5":
+    Incremental:
+      multicast_ip: 233.252.16.30
+      port: 30005
+    Instrument:
+      multicast_ip: 233.252.16.29
+      port: 10005
+    MarketRecovery:
+      multicast_ip: 233.252.16.31
+      port: 20005
+  "Canal 6":
+    Incremental:
+      multicast_ip: 233.252.16.37
+      port: 30006
+    Instrument:
+      multicast_ip: 233.252.16.36
+      port: 10006
+    MarketRecovery:
+      multicast_ip: 233.252.16.38
+      port: 20006
+  "Canal 7":
+    Incremental:
+      multicast_ip: 233.252.16.44
+      port: 30007
+    Instrument:
+      multicast_ip: 233.252.16.43
+      port: 10007
+    MarketRecovery:
+      multicast_ip: 233.252.16.45
+      port: 20007
+  "Canal 8":
+    Incremental:
+      multicast_ip: 23

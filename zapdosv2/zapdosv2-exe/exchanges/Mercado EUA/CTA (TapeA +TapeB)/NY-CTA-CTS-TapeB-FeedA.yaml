@@ -1,0 +1,142 @@
+exchange: NY-CTA-CTS-TapeB-FeedA
+channels:
+  "Channel 1":
+    Broadcast:
+      multicast_ip: 224.0.89.32
+      port: 40000
+    Retransmission:
+      multicast_ip: 224.0.89.96
+      port: 41000
+    TestBroadcast:
+      multicast_ip: 224.0.89.224
+      port: 42000
+  "Channel 2":
+    Broadcast:
+      multicast_ip: 224.0.89.33
+      port: 40001
+    Retransmission:
+      multicast_ip: 224.0.89.97
+      port: 41001
+    TestBroadcast:
+      multicast_ip: 224.0.89.225
+      port: 42001
+  "Channel 3":
+    Broadcast:
+      multicast_ip: 224.0.89.34
+      port: 40002
+    Retransmission:
+      multicast_ip: 224.0.89.98
+      port: 41002
+    TestBroadcast:
+      multicast_ip: 224.0.89.226
+      port: 42002
+  "Channel 4":
+    Broadcast:
+      multicast_ip: 224.0.89.35
+      port: 40003
+    Retransmission:
+      multicast_ip: 224.0.89.99
+      port: 41003
+    TestBroadcast:
+      multicast_ip: 224.0.89.227
+      port: 42003
+  "Channel 5":
+    Broadcast:
+      multicast_ip: 224.0.89.36
+      port: 40004
+    Retransmission:
+      multicast_ip: 224.0.89.100
+      port: 41004
+    TestBroadcast:
+      multicast_ip: 224.0.89.228
+      port: 42004
+  "Channel 6":
+    Broadcast:
+      multicast_ip: 224.0.89.37
+      port: 40005
+    Retransmission:
+      multicast_ip: 224.0.89.101
+      port: 41005
+    TestBroadcast:
+      multicast_ip: 224.0.89.229
+      port: 42005
+  "Channel 7":
+    Broadcast:
+      multicast_ip: 224.0.89.38
+      port: 40006
+    Retransmission:
+      multicast_ip: 224.0.89.102
+      port: 41006
+    TestBroadcast:
+      multicast_ip: 224.0.89.230
+      port: 42006
+  "Channel 8":
+    Broadcast:
+      multicast_ip: 224.0.89.39
+      port: 40007
+    Retransmission:
+      multicast_ip: 224.0.89.103
+      port: 41007
+    TestBroadcast:
+      multicast_ip: 224.0.89.231
+      port: 42007
+  "Channel 9":
+    Broadcast:
+      multicast_ip: 224.0.89.40
+      port: 40008
+    Retransmission:
+      multicast_ip: 224.0.89.104
+      port: 41008
+    TestBroadcast:
+      multicast_ip: 224.0.89.232
+      port: 42008
+  "Channel 10":
+    Broadcast:
+      multicast_ip: 224.0.89.41
+      port: 40009
+    Retransmission:
+      multicast_ip: 224.0.89.105
+      port: 41009
+    TestBroadcast:
+      multicast_ip: 224.0.89.233
+      port: 42009
+  "Channel 11":
+    Broadcast:
+      multicast_ip: 224.0.89.42
+      port: 40010
+    Retransmission:
+      multicast_ip: 224.0.89.106
+      port: 41010
+    TestBroadcast:
+      multicast_ip: 224.0.89.234
+      port: 42010
+  "Channel 12":
+    Broadcast:
+      multicast_ip: 224.0.89.43
+      port: 40011
+    Retransmission:
+      multicast_ip: 224.0.89.107
+      port: 41011
+    TestBroadcast:
+      multicast_ip: 224.0.89.235
+      port: 42011
+  "Index Channel 1":
+    Broadcast:
+      multicast_ip: 224.0.86.112
+      port: 40000
+    Retransmission:
+      multicast_ip: 224.0.86.116
+      port: 41000
+    TestBroadcast:
+      multicast_ip: 224.0.86.244
+      port: 42000
+  "Index Channel 2":
+    Broadcast:
+      multicast_ip: 224.0.86.113
+      port: 40001
+    Retransmission:
+      multicast_ip: 224.0.86.117
+      port: 41001
+    TestBroadcast:
+      multicast_ip: 224.0.86.245
+      port: 42001

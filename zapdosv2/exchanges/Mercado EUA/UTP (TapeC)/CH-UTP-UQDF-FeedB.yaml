@@ -1,0 +1,26 @@
+exchange: CH-UTP-UQDF-FeedB
+channels:
+  "Channel 1":
+    Broadcast:
+      multicast_ip: 233.46.176.80
+      port: 55630
+  "Channel 2":
+    Broadcast:
+      multicast_ip: 233.46.176.81
+      port: 55631
+  "Channel 3":
+    Broadcast:
+      multicast_ip: 233.46.176.82
+      port: 55632
+  "Channel 4":
+    Broadcast:
+      multicast_ip: 233.46.176.83
+      port: 55633
+  "Channel 5":
+    Broadcast:
+      multicast_ip: 233.46.176.84
+      port: 55634
+  "Channel 6":
+    Broadcast:
+      multicast_ip: 233.46.176.85
+      port: 55635

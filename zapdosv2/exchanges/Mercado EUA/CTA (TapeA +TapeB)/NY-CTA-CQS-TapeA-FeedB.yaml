@@ -1,0 +1,55 @@
+exchange: NY-CTA-CQS-TapeA-FeedB
+channels:
+  "Channel 1":
+    Broadcast:
+      multicast_ip: 224.0.90.128
+      port: 40000
+    Retransmission:
+      multicast_ip: 224.0.90.80
+      port: 41000
+    TestBroadcast:
+      multicast_ip: 224.0.90.208
+      port: 42000
+  "Channel 2":
+    Broadcast:
+      multicast_ip: 224.0.90.129
+      port: 40001
+    Retransmission:
+      multicast_ip: 224.0.90.81
+      port: 41001
+    TestBroadcast:
+      multicast_ip: 224.0.90.209
+      port: 42001
+  "Channel 3":
+    Broadcast:
+      multicast_ip: 224.0.90.130
+      port: 40002
+    Retransmission:
+      multicast_ip: 224.0.90.82
+      port: 41002
+    TestBroadcast:
+      multicast_ip: 224.0.90.210
+      port: 42002
+  "Channel 4":
+    Broadcast:
+      multicast_ip: 224.0.90.131
+      port: 40003
+    Retransmission:
+      multicast_ip: 224.0.90.83
+      port: 41003
+    TestBroadcast:
+      multicast_ip: 224.0.90.211
+      port: 42003
+  "Channel 5":
+    Broadcast:
+      multicast_ip: 224.0.90.132
+      port: 40004
+    Retransmission:
+      multicast_ip: 224.0.90.84
+      port: 41004
+    TestBroadcast:
+      multicast_ip: 224.0.90.212
+      port: 42004
+  "Channel 6":
+    Broadcast:
+      multicast_ip:

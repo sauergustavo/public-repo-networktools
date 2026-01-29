@@ -1,0 +1,26 @@
+exchange: B3-BIN-BMF-FeedB
+channels:
+  "Canal 68":
+    Incremental:
+      multicast_ip: 233.252.9.5
+      port: 20068
+  "Canal 70":
+    Incremental:
+      multicast_ip: 233.252.9.8
+      port: 20070
+  "Canal 72":
+    Incremental:
+      multicast_ip: 233.252.9.11
+      port: 20072
+  "Canal 74":
+    Incremental:
+      multicast_ip: 233.252.9.14
+      port: 20074
+  "Canal 76":
+    Incremental:
+      multicast_ip: 233.252.9.17
+      port: 20076
+  "Canal 78":
+    Incremental:
+      multicast_ip: 233.252.9.20
+      port: 20078
