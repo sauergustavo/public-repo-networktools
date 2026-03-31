@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <RestoreSuccess Condition=" '$(RestoreSuccess)' == '' ">True</RestoreSuccess>
+    <RestoreTool Condition=" '$(RestoreTool)' == '' ">NuGet</RestoreTool>
+    <ProjectAssetsFile Condition=" '$(ProjectAssetsFile)' == '' ">$(MSBuildThisFileDirectory)project.assets.json</ProjectAssetsFile>
+    <NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">/Users/gustavo/.nuget/packages/</NuGetPackageRoot>
+    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">/Users/gustavo/.nuget/packages/</NuGetPackageFolders>
+    <NuGetProjectStyle Condition=" '$(NuGetProjectStyle)' == '' ">PackageReference</NuGetProjectStyle>
+    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">6.11.1</NuGetToolVersion>
+  </PropertyGroup>
+  <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <SourceRoot Include="/Users/gustavo/.nuget/packages/" />
+  </ItemGroup>
+  <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Content Include="$(NuGetPackageRoot)vncsharpcore/1.2.1/contentFiles/any/net6.0-windows7.0/Resources/vncviewer.ico" Condition="Exists('$(NuGetPackageRoot)vncsharpcore/1.2.1/contentFiles/any/net6.0-windows7.0/Resources/vncviewer.ico')">
+      <NuGetPackageId>VncSharpCore</NuGetPackageId>
+      <NuGetPackageVersion>1.2.1</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources/vncviewer.ico</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)vncsharpcore/1.2.1/contentFiles/any/net6.0-windows7.0/zlib.NET/history.txt" Condition="Exists('$(NuGetPackageRoot)vncsharpcore/1.2.1/contentFiles/any/net6.0-windows7.0/zlib.NET/history.txt')">
+      <NuGetPackageId>VncSharpCore</NuGetPackageId>
+      <NuGetPackageVersion>1.2.1</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>zlib.NET/history.txt</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)vncsharpcore/1.2.1/contentFiles/any/net6.0-windows7.0/zlib.NET/license.txt" Condition="Exists('$(NuGetPackageRoot)vncsharpcore/1.2.1/contentFiles/any/net6.0-windows7.0/zlib.NET/license.txt')">
+      <NuGetPackageId>VncSharpCore</NuGetPackageId>
+      <NuGetPackageVersion>1.2.1</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>zlib.NET/license.txt</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)vncsharpcore/1.2.1/contentFiles/any/net6.0-windows7.0/zlib.NET/readme.txt" Condition="Exists('$(NuGetPackageRoot)vncsharpcore/1.2.1/contentFiles/any/net6.0-windows7.0/zlib.NET/readme.txt')">
+      <NuGetPackageId>VncSharpCore</NuGetPackageId>
+      <NuGetPackageVersion>1.2.1</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>zlib.NET/readme.txt</Link>
+    </Content>
+  </ItemGroup>
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)reportgenerator/5.4.3/build/netstandard2.0/ReportGenerator.props" Condition="Exists('$(NuGetPackageRoot)reportgenerator/5.4.3/build/netstandard2.0/ReportGenerator.props')" />
+    <Import Project="$(NuGetPackageRoot)microsoft.extensions.configuration.usersecrets/8.0.1/buildTransitive/net6.0/Microsoft.Extensions.Configuration.UserSecrets.props" Condition="Exists('$(NuGetPackageRoot)microsoft.extensions.configuration.usersecrets/8.0.1/buildTransitive/net6.0/Microsoft.Extensions.Configuration.UserSecrets.props')" />
+  </ImportGroup>
+  <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <PkgReportGenerator Condition=" '$(PkgReportGenerator)' == '' ">/Users/gustavo/.nuget/packages/reportgenerator/5.4.3</PkgReportGenerator>
+    <PkgOpenCover Condition=" '$(PkgOpenCover)' == '' ">/Users/gustavo/.nuget/packages/opencover/4.7.1221</PkgOpenCover>
+    <PkgMicrosoft_Xaml_Behaviors_Wpf Condition=" '$(PkgMicrosoft_Xaml_Behaviors_Wpf)' == '' ">/Users/gustavo/.nuget/packages/microsoft.xaml.behaviors.wpf/1.1.135</PkgMicrosoft_Xaml_Behaviors_Wpf>
+    <PkgMicrosoft_Web_WebView2 Condition=" '$(PkgMicrosoft_Web_WebView2)' == '' ">/Users/gustavo/.nuget/packages/microsoft.web.webview2/1.0.2957.106</PkgMicrosoft_Web_WebView2>
+    <PkgAWSSDK_Core Condition=" '$(PkgAWSSDK_Core)' == '' ">/Users/gustavo/.nuget/packages/awssdk.core/3.7.401.6</PkgAWSSDK_Core>
+    <PkgAWSSDK_EC2 Condition=" '$(PkgAWSSDK_EC2)' == '' ">/Users/gustavo/.nuget/packages/awssdk.ec2/3.7.429.1</PkgAWSSDK_EC2>
+  </PropertyGroup>
+</Project>

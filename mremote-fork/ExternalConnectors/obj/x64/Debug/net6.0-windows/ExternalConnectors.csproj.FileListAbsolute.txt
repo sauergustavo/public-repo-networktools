@@ -1,0 +1,17 @@
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/bin/x64/Debug/net6.0-windows/ExternalConnectors.deps.json
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/bin/x64/Debug/net6.0-windows/ExternalConnectors.dll
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/bin/x64/Debug/net6.0-windows/ExternalConnectors.pdb
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.csproj.AssemblyReference.cache
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.AWS.AWSConnectionForm.resources
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.CPS.CPSConnectionForm.resources
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.DSS.SSConnectionForm.resources
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.csproj.GenerateResource.cache
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.AssemblyInfoInputs.cache
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.AssemblyInfo.cs
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.csproj.CoreCompileInputs.cache
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.sourcelink.json
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.dll
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/refint/ExternalConnectors.dll
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ExternalConnectors.pdb
+/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/x64/Debug/net6.0-windows/ref/ExternalConnectors.dll

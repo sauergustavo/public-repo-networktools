@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/gustavo/Github/mremote-fork/ExternalConnectors/ExternalConnectors.csproj": {}
+  },
+  "projects": {
+    "/Users/gustavo/Github/mremote-fork/ExternalConnectors/ExternalConnectors.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/gustavo/Github/mremote-fork/ExternalConnectors/ExternalConnectors.csproj",
+        "projectName": "ExternalConnectors",
+        "projectPath": "/Users/gustavo/Github/mremote-fork/ExternalConnectors/ExternalConnectors.csproj",
+        "packagesPath": "/Users/gustavo/.nuget/packages/",
+        "outputPath": "/Users/gustavo/Github/mremote-fork/ExternalConnectors/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/gustavo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0-windows7.0": {
+            "targetAlias": "net6.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0-windows7.0": {
+          "targetAlias": "net6.0-windows",
+          "dependencies": {
+            "AWSSDK.Core": {
+              "target": "Package",
+              "version": "[3.7.401.6, )"
+            },
+            "AWSSDK.EC2": {
+              "target": "Package",
+              "version": "[3.7.429.1, )"
+            },
+            "BouncyCastle.Cryptography": {
+              "target": "Package",
+              "version": "[2.5.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/local/share/dotnet/sdk/8.0.417/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
