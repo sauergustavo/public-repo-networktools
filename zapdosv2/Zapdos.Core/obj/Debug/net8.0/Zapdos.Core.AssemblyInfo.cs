@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Zapdos.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+796003073fae61dc0716f1b800cc9fc262b00b31")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f77e68a236f7ba4ea9fc8a647977997962284c36")]
 [assembly: System.Reflection.AssemblyProductAttribute("Zapdos.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Zapdos.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
